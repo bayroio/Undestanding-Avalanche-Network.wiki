@@ -1,6 +1,11 @@
-Avalanche por AVA-LABS es un blockchain de 3era generación utilizado principalmente en los proyectos DE-FI, este se compone de 3 principales redes:
+Avalanche por AVA-LABS es un blockchain de 3era generación utilizado principalmente en los proyectos DE-FI, este se compone de 3 principales redes contenidas en una Subnet especial llamada Primary Network:
 
-Red X (eXchange)
-Red P (Platform)
-Red C (EVM implementation)
+**Mecanismo de consenso : Avalanche Consensus Protocol**
+Red X (eXchange): Blockchain para generar assets, ademas es capaz de realizar las transferencias entre las red P y C
 
+**Mecanismo de consenso : Snowman Consesus Protocol**
+Red P (Platform) : Blockchain de metadatos y coordina los validadores
+Red C (EVM implementation): 
+
+
+Primary Network 
