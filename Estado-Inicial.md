@@ -3,7 +3,7 @@ Avalanche por AVA-LABS es un blockchain de 3era generación utilizado principalm
 **Mecanismo de consenso : Avalanche Consensus Protocol**
 Red X (eXchange): Blockchain para generar assets, ademas es capaz de realizar las transferencias entre las red P y C
 
-**Mecanismo de consenso : Snowman Consesus Protocol**
+**Mecanismo de consenso : Snowman Consesus Protocol** 
 Red P (Platform) : Blockchain de metadatos y coordina los validadores
 Red C (EVM implementation): 
 
