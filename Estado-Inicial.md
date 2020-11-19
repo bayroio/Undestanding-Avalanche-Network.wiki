@@ -7,6 +7,5 @@ Red X (eXchange): Blockchain para generar assets, ademas es capaz de realizar la
 Red P (Platform) : Blockchain de metadatos y coordina los validadores. En estas sub redes, los validadores tienen control completo sobre los datos, el modelo económico, maquina virtual y mecanismo de consenso.
 Red C (EVM implementation): 
 
-
 Primary Network 
 
